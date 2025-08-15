@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Metadata -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Spaghetti Bolognese Recipe</title>
+</head>
+<body>
+   
+    <header>
+        <h1>Classic Spaghetti Bolognese</h1>
+        <p>
+            This <strong>rich and hearty</strong> spaghetti Bolognese is a
+            <em>family favorite</em> perfect for weeknight dinners or special occasions.
+            With tender ground beef, aromatic vegetables, and a savory tomato sauce,
+            it’s <mark>comfort food at its finest</mark>.
+        </p>
+    </header>
+
+ 
+    <section>
+        <h2>Recipe Information</h2>
+        <p><strong>Prep Time:</strong> 15 minutes</p>
+        <p><strong>Cook Time:</strong> 1 hour</p>
+        <p><strong>Servings:</strong> 4</p>
+        <p><strong>Difficulty:</strong> Intermediate</p>
+    </section>
+
+   
+    <section>
+        <h2>Ingredients</h2>
+        <ul>
+            <li>2 tbsp olive oil</li>
+            <li>1 large onion, finely chopped</li>
+            <li>2 garlic cloves, minced</li>
+            <li>500g ground beef</li>
+            <li>400g can chopped tomatoes</li>
+            <li>2 tbsp tomato paste</li>
+            <li>1 tsp dried oregano</li>
+            <li>Salt and pepper to taste</li>
+            <li>300g spaghetti</li>
+            <li>Fresh basil leaves for garnish</li>
+        </ul>
+    </section>
+
+  
+    <section>
+        <h2>Instructions</h2>
+        <ol>
+            <li>Heat olive oil in a large skillet over medium heat.</li>
+            <li>Add the chopped onion and cook until soft, about 5 minutes.</li>
+            <li>Stir in garlic and cook for 1 minute.</li>
+            <li>Add the ground beef and cook until browned.</li>
+            <li>Stir in chopped tomatoes, tomato paste, oregano, salt, and pepper.</li>
+            <li>Reduce heat and let simmer for 45 minutes, stirring occasionally.</li>
+            <li>Meanwhile, cook spaghetti according to package instructions.</li>
+            <li>Drain spaghetti and divide among plates.</li>
+            <li>Top with Bolognese sauce and garnish with fresh basil.</li>
+            <li>Serve hot and enjoy!</li>
+        </ol>
+    </section>
+
+
+    <section>
+        <h2>Tips</h2>
+        <p>
+            For an even richer flavor, <u>let the sauce simmer longer</u>.
+            You can also replace ground beef with ground turkey for a lighter option.
+        </p>
+    </section>
+
+    <figure>
+        <img src="spaghetti-bolognese.jpg" alt="A plate of classic spaghetti bolognese topped with basil" width="400">
+        <figcaption>Delicious homemade spaghetti bolognese.</figcaption>
+    </figure>
+
+
+    <footer>
+        <p> My Recipe Collection</p>
+    </footer>
+</body>
+</html>
