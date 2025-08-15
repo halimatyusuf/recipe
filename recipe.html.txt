@@ -1,83 +1,71 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Metadata -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Classic Spaghetti Bolognese Recipe</title>
+    <title>Pounded Yam and Egusi Soup Recipe</title>
 </head>
 <body>
-   
+    <!-- Header Section -->
     <header>
-        <h1>Classic Spaghetti Bolognese</h1>
-        <p>
-            This <strong>rich and hearty</strong> spaghetti Bolognese is a
-            <em>family favorite</em> perfect for weeknight dinners or special occasions.
-            With tender ground beef, aromatic vegetables, and a savory tomato sauce,
-            it’s <mark>comfort food at its finest</mark>.
-        </p>
+        <h1>Pounded Yam and Egusi Soup</h1>
+        <p><em>Pounded Yam and Egusi Soup</em> is a beloved <strong>Nigerian delicacy</strong> often enjoyed during special occasions.
+        The smooth, stretchy texture of pounded yam pairs perfectly with the rich, flavorful egusi soup made from melon seeds,
+        vegetables, and spices.</p>
     </header>
 
- 
+    <!-- Recipe Details Section -->
     <section>
         <h2>Recipe Information</h2>
-        <p><strong>Prep Time:</strong> 15 minutes</p>
-        <p><strong>Cook Time:</strong> 1 hour</p>
-        <p><strong>Servings:</strong> 4</p>
-        <p><strong>Difficulty:</strong> Intermediate</p>
+        <p><strong>Preparation time:</strong> <u>20 minutes</u></p>
+        <p><strong>Cooking time:</strong> <u>45 minutes</u></p>
+        <p><strong>Servings:</strong> 4 people</p>
+        <p><strong>Difficulty level:</strong> Intermediate</p>
     </section>
 
-   
+    <!-- Ingredients Section -->
     <section>
         <h2>Ingredients</h2>
         <ul>
-            <li>2 tbsp olive oil</li>
-            <li>1 large onion, finely chopped</li>
-            <li>2 garlic cloves, minced</li>
-            <li>500g ground beef</li>
-            <li>400g can chopped tomatoes</li>
-            <li>2 tbsp tomato paste</li>
-            <li>1 tsp dried oregano</li>
-            <li>Salt and pepper to taste</li>
-            <li>300g spaghetti</li>
-            <li>Fresh basil leaves for garnish</li>
+            <li>4 cups yam (peeled and cut into chunks)</li>
+            <li>2 cups ground egusi (melon seeds)</li>
+            <li>500g assorted meat (beef, goat meat, or chicken)</li>
+            <li>2 cups chopped spinach or ugu leaves</li>
+            <li>2 tablespoons ground crayfish</li>
+            <li>1/2 cup palm oil</li>
+            <li>2 seasoning cubes</li>
+            <li>Salt to taste</li>
+            <li>1 tablespoon ground pepper</li>
+            <li>1 medium onion (chopped)</li>
         </ul>
     </section>
 
-  
+    <!-- Instructions Section -->
     <section>
         <h2>Instructions</h2>
         <ol>
-            <li>Heat olive oil in a large skillet over medium heat.</li>
-            <li>Add the chopped onion and cook until soft, about 5 minutes.</li>
-            <li>Stir in garlic and cook for 1 minute.</li>
-            <li>Add the ground beef and cook until browned.</li>
-            <li>Stir in chopped tomatoes, tomato paste, oregano, salt, and pepper.</li>
-            <li>Reduce heat and let simmer for 45 minutes, stirring occasionally.</li>
-            <li>Meanwhile, cook spaghetti according to package instructions.</li>
-            <li>Drain spaghetti and divide among plates.</li>
-            <li>Top with Bolognese sauce and garnish with fresh basil.</li>
-            <li>Serve hot and enjoy!</li>
+            <li>Boil the yam chunks until soft, then pound in a mortar or use a yam pounder until smooth and stretchy.</li>
+            <li>In a pot, season and boil assorted meat until tender. Keep the stock aside.</li>
+            <li>Heat palm oil in a pot, add onions, and fry for 2 minutes.</li>
+            <li>Add the ground egusi and fry gently for about 5 minutes, stirring to prevent burning.</li>
+            <li>Pour in the meat stock, stir, and let it cook for another 10 minutes.</li>
+            <li>Add the cooked meat, crayfish, pepper, and seasoning cubes. Stir well.</li>
+            <li>Add the chopped vegetables and simmer for 5 minutes.</li>
+            <li>Serve hot with freshly prepared pounded yam.</li>
         </ol>
     </section>
 
-
+    <!-- Additional Information Section -->
     <section>
         <h2>Tips</h2>
-        <p>
-            For an even richer flavor, <u>let the sauce simmer longer</u>.
-            You can also replace ground beef with ground turkey for a lighter option.
-        </p>
+        <p><mark>Tip:</mark> For a richer flavor, toast the ground egusi lightly before cooking.
+        Also, make sure to pound the yam while it’s still hot for the best texture.</p>
     </section>
 
-    <figure>
-        <img src="spaghetti-bolognese.jpg" alt="A plate of classic spaghetti bolognese topped with basil" width="400">
-        <figcaption>Delicious homemade spaghetti bolognese.</figcaption>
-    </figure>
-
-
-    <footer>
-        <p> My Recipe Collection</p>
-    </footer>
+    <!-- Image Section -->
+    <section>
+        <h2>Final Dish</h2>
+        <img src="pounded-yam-egusi.jpg" alt="Pounded Yam and Egusi Soup served on a plate" width="400">
+    </section>
 </body>
 </html>
